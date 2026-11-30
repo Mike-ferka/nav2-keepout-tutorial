@@ -1,0 +1,13 @@
+repositories:
+  navigation2:
+    type: git
+    url: https://github.com/ros-navigation/navigation2.git
+    version: c7046550547d382a5186d106b0895eda02485d7c
+  navigation2_tutorials:
+    type: git
+    url: https://github.com/ros-navigation/navigation2_tutorials.git
+    version: 5b047515267795460ae6b1bbddbb9960f44ccad3
+  nav2_keepout_tutorial:
+    type: git
+    url: https://github.com/Mike-ferka/nav2-keepout-tutorial.git
+    version: main
