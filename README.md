@@ -48,4 +48,4 @@ If Terminal 1 is restarted, run Terminal 2 again.
 - RViz: Add → Map → topic `/keepout_filter_mask`, Durability **Transient Local**: the zones overlay the map.
 - Send a **Nav2 Goal** on the far side of a keepout zone: the planned path goes around it.
 
-![Keepout demo](media/keepout_demo.png)
+![Keepout demo](keepout_demo.png)
