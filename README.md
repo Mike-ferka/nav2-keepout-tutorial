@@ -54,3 +54,7 @@ If Terminal 1 is restarted, run Terminal 2 again.
 ![The keepout mask over the map; planned paths go around the zones](media/keepout_mask.png)
 
 *The keepout mask over the map; planned paths go around the zones*
+
+![The keepout mask over the map; planned paths go around the zones](media/keepout_mask.png)
+
+*The keepout mask over the map; planned paths go around the zones*
