@@ -49,3 +49,8 @@ If Terminal 1 is restarted, run Terminal 2 again.
 - Send a **Nav2 Goal** on the far side of a keepout zone: the planned path goes around it.
 
 ![Keepout demo](image.png)
+## Screenshots
+
+![The keepout mask over the map; planned paths go around the zones](media/keepout_mask.png)
+
+*The keepout mask over the map; planned paths go around the zones*
