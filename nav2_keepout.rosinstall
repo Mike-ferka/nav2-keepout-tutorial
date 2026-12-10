@@ -9,5 +9,5 @@ repositories:
     version: 5b047515267795460ae6b1bbddbb9960f44ccad3
   nav2_keepout_tutorial:
     type: git
-    url: https://github.com/Mike-ferka/nav2-keepout-tutorial.git
+    url: https://gitlab.com/utahstate/courses/robotics-student/ferka-michael/nav2_keepout_tutorial.git
     version: main
